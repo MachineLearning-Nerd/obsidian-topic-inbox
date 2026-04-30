@@ -1,0 +1,9 @@
+{
+  "id": "topic-inbox",
+  "name": "Topic Inbox",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Route Obsidian Web Clipper captures from an inbox into topic folders.",
+  "author": "Dinesh Jinjala",
+  "isDesktopOnly": false
+}

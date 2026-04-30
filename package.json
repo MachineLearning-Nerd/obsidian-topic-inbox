@@ -1,0 +1,29 @@
+{
+  "name": "obsidian-topic-inbox",
+  "version": "0.1.0",
+  "description": "Obsidian companion plugin for routing Web Clipper captures into topic folders.",
+  "main": "main.js",
+  "scripts": {
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
+    "dev": "node esbuild.config.mjs",
+    "test": "vitest run",
+    "typecheck": "tsc -noEmit -skipLibCheck"
+  },
+  "keywords": [
+    "obsidian",
+    "plugin",
+    "web-clipper",
+    "notes"
+  ],
+  "author": "Dinesh Jinjala",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.12.12",
+    "builtin-modules": "^3.3.0",
+    "esbuild": "^0.24.0",
+    "obsidian": "^1.8.7",
+    "tslib": "^2.8.1",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.8"
+  }
+}
